@@ -1,1 +1,1 @@
-feat: initial commit\ntest: add unit tests for api endpoints\n
+feat: initial commit\ntest: add unit tests for api endpoints\nrefactor: simplify state management\n
