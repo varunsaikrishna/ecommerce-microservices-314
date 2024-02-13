@@ -1,1 +1,1 @@
-feat: initial commit\n
+feat: initial commit\ntest: add unit tests for api endpoints\n
