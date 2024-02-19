@@ -1,1 +1,1 @@
-feat: initial commit\ntest: add unit tests for api endpoints\nrefactor: simplify state management\nfeat: implement user profile page\nfix: handle edge case in data grouping\nrefactor: simplify state management\n
+feat: initial commit\ntest: add unit tests for api endpoints\nrefactor: simplify state management\nfeat: implement user profile page\nfix: handle edge case in data grouping\nrefactor: simplify state management\ntest: add unit tests for api endpoints\n
